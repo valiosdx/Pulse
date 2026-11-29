@@ -1,0 +1,3 @@
+/* Screen-only rules from CekAkhir.dc.html, scoped to .s-CekAkhir. */
+.s-CekAkhir .goyang{animation:goyang 3.8s ease-in-out infinite alternate}
+@keyframes goyang{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}

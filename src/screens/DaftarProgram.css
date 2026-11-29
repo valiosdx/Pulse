@@ -1,0 +1,8 @@
+/* Screen-only rules from DaftarProgram.dc.html, scoped to .s-DaftarProgram. */
+.s-DaftarProgram .goyang{animation:goyang 3.8s ease-in-out infinite alternate}
+@keyframes goyang{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.s-DaftarProgram .goyang{animation:goyang 3.8s ease-in-out infinite alternate}
+.s-DaftarProgram .tumbuh{transition:box-shadow .2s ease}
+.s-DaftarProgram .tumbuh:active{box-shadow:0 0 0 3px #E3C17A,0 0 26px 8px rgba(240,200,110,.7)!important}
+.s-DaftarProgram .tumbuh.buka{animation:kilau 2.6s ease-in-out infinite alternate}
+@keyframes kilau{from{box-shadow:0 0 0 3px #E3C17A,0 0 10px 2px rgba(240,200,110,.4)}to{box-shadow:0 0 0 3px #E3C17A,0 0 24px 7px rgba(240,200,110,.7)}}

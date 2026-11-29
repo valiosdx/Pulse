@@ -1,0 +1,8 @@
+/* Screen-only rules from TumbuhKarya.dc.html, scoped to .s-TumbuhKarya. */
+.s-TumbuhKarya .goyang{animation:goyang 3.8s ease-in-out infinite alternate}
+@keyframes goyang{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes naik{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes halo{0%,100%{transform:scale(.92);opacity:.35}50%{transform:scale(1.06);opacity:.8}}
+.s-TumbuhKarya .naik{animation:naik .7s cubic-bezier(.2,.8,.2,1) both}
+.s-TumbuhKarya .halo{transform-box:fill-box;transform-origin:center;animation:halo 3.2s ease-in-out infinite}
+.s-TumbuhKarya .kedip{animation:kedip 2.4s ease-in-out infinite}

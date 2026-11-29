@@ -1,0 +1,12 @@
+/* Screen-only rules from HariMalam.dc.html, scoped to .s-HariMalam. */
+.s-HariMalam a{color:#A4D3AB;text-underline-offset:3px}
+.s-HariMalam a:hover{color:#E8EEF5}
+.s-HariMalam :focus-visible{outline:3px solid #A4D3AB;outline-offset:2px;border-radius:8px}
+.s-HariMalam input::placeholder{color:#A3B1C2;opacity:1}
+.s-HariMalam input{caret-color:#A4D3AB}
+.s-HariMalam .goyang{animation:goyang 3.8s ease-in-out infinite alternate}
+.s-HariMalam .tumbuh{transition:box-shadow .2s ease}
+.s-HariMalam .tumbuh:active{box-shadow:0 0 0 3px #E3C17A,0 0 26px 8px rgba(240,200,110,.7)!important}
+.s-HariMalam .tumbuh.buka{animation:kilau 2.6s ease-in-out infinite alternate}
+@keyframes kilau{from{box-shadow:0 0 0 3px #E3C17A,0 0 10px 2px rgba(240,200,110,.4)}to{box-shadow:0 0 0 3px #E3C17A,0 0 24px 7px rgba(240,200,110,.7)}}
+@keyframes goyang{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}

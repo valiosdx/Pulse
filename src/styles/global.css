@@ -1,0 +1,65 @@
+/*
+ * Mashraf design tokens and base rules (from the design's "Arah desain"
+ * board and the rules every artboard shares).
+ *
+ * Colour follows the time of use: classes and actions are by day (light),
+ * audio is heard in bed before sleep (Subuh sky blue, not black).
+ */
+:root {
+  --embun: #F2F5F0;        /* day ground */
+  --tinta: #13261E;        /* text */
+  --zamrud: #0B6E49;       /* day button, links */
+  --mint: #A4D3AB;         /* night button, selection */
+  --langit-subuh: #0F1A2A; /* night ground */
+  --fajar: #B8862B;        /* "now" marker */
+  --garis: #D5DED6;        /* borders */
+  --redup: #4E6158;        /* secondary text */
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-arab: 'Amiri', serif;
+}
+
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--embun);
+  color: var(--tinta);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+#root { min-height: 100dvh; }
+
+a { color: var(--zamrud); text-underline-offset: 3px; }
+a:hover { color: var(--tinta); }
+::selection { background: var(--mint); color: #0A2418; }
+button, input, textarea, select { font-family: inherit; font-size: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--zamrud); outline-offset: 2px; border-radius: 8px; }
+input::placeholder, textarea::placeholder { color: #6B7C73; opacity: 1; }
+input, textarea { caret-color: var(--zamrud); }
+
+@keyframes napas { 0%, 100% { transform: scale(.6); opacity: .55; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes kedip { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* The phone frame: one phone wide, full viewport height. */
+.screen {
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+@media (min-width: 600px) {
+  .screen { box-shadow: 0 0 0 1px rgba(19, 38, 30, .06), 0 20px 60px rgba(19, 38, 30, .12); }
+}
+
+.loading {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--redup);
+}
