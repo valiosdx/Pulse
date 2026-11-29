@@ -16,7 +16,8 @@ export default class KodeMasuk extends DCLogic {
   componentDidMount() { this.iv = setInterval(() => this.setState(s => ({ tunggu: Math.max(0, s.tunggu - 1) })), 1000); }
   componentWillUnmount() { clearInterval(this.iv); }
   renderVals() {
-    const ke = new URLSearchParams(window.location.search).get('ke') === 'daftar' ? 'daftar' : 'masuk';
+    const query = window.location.search || '?' + (window.location.hash.split('?')[1] || '');
+    const ke = new URLSearchParams(query).get('ke') === 'daftar' ? 'daftar' : 'masuk';
     const siap = this.state.kode.length === PANJANG;
     return {
       kembali: ke === 'daftar' ? 'Daftar.dc.html' : 'Masuk.dc.html',
