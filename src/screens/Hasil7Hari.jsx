@@ -1,5 +1,5 @@
-// Generated from the design artboard Hasil7Hari.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard Hasil7Hari.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -55,29 +55,7 @@ export default class Hasil7Hari extends DCLogic {
               {"Tercapai."}
             </h1>
             <section aria-label="Angka Anda" style={{ marginTop: "22px", padding: "18px 18px 22px", borderRadius: "24px", background: "#FFFFFF", border: "1px solid #D5DED6" }}>
-              <div style={{ marginTop: "18px" }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-                  <span style={{ fontWeight: "700" }}>
-                    {"Skor Tumbuh"}
-                  </span>
-                  <span style={{ color: "#0B6E49", fontWeight: "800", fontSize: "15px" }}>
-                    {"naik 45"}
-                  </span>
-                </div>
-                <div role="img" aria-label="Skor Tumbuh dari 26 ke 71" style={{ position: "relative", height: "44px", marginTop: "4px" }}>
-                  <span style={{ position: "absolute", left: "0", right: "0", top: "20px", height: "4px", borderRadius: "2px", background: "#E2E8E2" }} />
-                  <span style={{ position: "absolute", left: "26.0%", width: "45.0%", top: "20px", height: "4px", background: "#A4D3AB" }} />
-                  <span style={{ position: "absolute", left: "calc(26.0% - 7px)", top: "15px", width: "14px", height: "14px", borderRadius: "50%", background: "#8FA89A" }} />
-                  <span style={{ position: "absolute", left: "calc(71.0% - 9px)", top: "13px", width: "18px", height: "18px", borderRadius: "50%", background: "#0B6E49" }} />
-                  <span style={{ position: "absolute", left: "calc(26.0% - 20px)", width: "40px", top: "-4px", textAlign: "center", color: "#4E6158", fontWeight: "800", fontSize: "15px" }}>
-                    {"26"}
-                  </span>
-                  <span style={{ position: "absolute", left: "calc(71.0% - 20px)", width: "40px", top: "-8px", textAlign: "center", color: "#0B6E49", fontWeight: "800", fontSize: "20px" }}>
-                    {"71"}
-                  </span>
-                </div>
-              </div>
-              <div style={{ marginTop: "18px" }}>
+              <div style={{ marginTop: "0" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
                   <span style={{ fontWeight: "700" }}>
                     {"Berani tampil"}

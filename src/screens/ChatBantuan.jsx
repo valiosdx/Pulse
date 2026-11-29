@@ -1,5 +1,5 @@
-// Generated from the design artboard ChatBantuan.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard ChatBantuan.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -14,8 +14,8 @@ export default class ChatBantuan extends DCLogic {
   componentWillUnmount() { clearTimeout(this.t1); clearTimeout(this.t2); }
   tanya(k) {
     const J = { Pembayaran: ['Soal pembayaran, jawaban paling sering ada di sini.', 'BantuanBayar.dc.html', 'Bantuan pembayaran'],
-      Audio: ['Setiap audio punya dua versi, Binaural beat dan Suara alam. Keduanya pakai earphone.', 'BantuanAudio.dc.html', 'Bantuan audio'],
-      Akun: ['Masuk, password, dan perangkat ada di sini.', 'BantuanAkun.dc.html', 'Bantuan akun'],
+      Audio: ['Setiap audio berisi suara terapis dengan latar suara alam, tanpa musik. Pakai earphone.', 'BantuanAudio.dc.html', 'Bantuan audio'],
+      Akun: ['Masuk dengan kode email dan batas perangkat ada di sini.', 'BantuanAkun.dc.html', 'Bantuan akun'],
       Mitra: ['Komisi cair sebulan sekali, mulai Rp100.000.', 'BantuanMitra.dc.html', 'Bantuan mitra'] };
     this.setState(s => ({ pesan: s.pesan.concat([{ b: 0, t: k }]), ketik: true, sisa: s.sisa.filter(x => x !== k) }));
     clearTimeout(this.t2);

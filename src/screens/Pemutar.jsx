@@ -1,29 +1,48 @@
-// Generated from the design artboard Pemutar.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard Pemutar.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
+import { Navigate } from 'react-router-dom';
 import DcLink from '../components/DcLink.jsx';
 import './Pemutar.css';
 
 export default class Pemutar extends DCLogic {
-  state = { main: true, pos: 500, ti: 1, versi: (() => { try { return sessionStorage.getItem('mx_versi') || 'binaural'; } catch (e) { return 'binaural'; } })() };
-  componentDidMount() { this.iv = setInterval(() => { if (this.state.main) this.setState(st => ({ pos: Math.min(1200, st.pos + 1) })); }, 1000); }
+  // Auto-stop timer (Standar Mashraf): 15, 30 or 45 minutes. In the last
+  // 30 seconds the volume goes down to 0, then the audio stops.
+  static TIMER = [15, 30, 45];
+  static FADE = 30;
+  static LENGTH = 1200;
+
+  state = { main: true, pos: 500, ti: 1, tSisa: 30 * 60, vol: 1, selesai: false };
+  componentDidMount() { this.iv = setInterval(() => this.detik(), 1000); }
   componentWillUnmount() { clearInterval(this.iv); }
+  detik() {
+    if (!this.state.main) return;
+    this.setState(st => {
+      const pos = Math.min(Pemutar.LENGTH, st.pos + 1);
+      const tSisa = Math.max(0, st.tSisa - 1);
+      const vol = Math.min(1, tSisa / Pemutar.FADE);
+      if (pos >= Pemutar.LENGTH) return { pos, selesai: true, main: false };
+      if (tSisa === 0) return { pos, tSisa: Pemutar.TIMER[st.ti] * 60, vol: 1, main: false };
+      return { pos, tSisa, vol };
+    });
+  }
   renderVals() {
-    const pos = this.state.pos, pct = pos / 1200 * 100, mm = x => Math.floor(x / 60) + ':' + String(x % 60).padStart(2, '0');
-    const T = [15, 30, 60, 0], tm = T[this.state.ti], alam = this.state.versi === 'alam';
+    const pos = this.state.pos, pct = pos / Pemutar.LENGTH * 100, mm = x => Math.floor(x / 60) + ':' + String(x % 60).padStart(2, '0');
+    const tm = Pemutar.TIMER[this.state.ti], memelan = this.state.main && this.state.vol < 1;
     return { main: this.state.main, jeda: !this.state.main, label: this.state.main ? 'Jeda' : 'Putar',
-      pos, lewat: mm(pos), sisa: mm(1200 - pos),
+      pos, lewat: mm(pos), sisa: mm(Pemutar.LENGTH - pos),
       isi: { position: 'absolute', left: 0, top: 0, bottom: 0, width: pct + '%', borderRadius: 3, background: '#A4D3AB', transition: 'width .4s linear' },
       kenop: { position: 'absolute', left: 'calc(' + pct + '% - 8px)', top: -5, width: 16, height: 16, borderRadius: '50%', background: '#FFFFFF', transition: 'left .4s linear' },
       mundur: () => this.setState(st => ({ pos: Math.max(0, st.pos - 15) })),
-      timer: () => this.setState(st => ({ ti: (st.ti + 1) % 4 })), tLabel: tm ? tm + ' menit' : 'Timer mati', tAria: tm ? 'Berhenti otomatis, ' + tm + ' menit' : 'Berhenti otomatis mati',
-      bin: !alam, alam, vNama: alam ? 'Suara alam' : 'Binaural beat', vAria: 'Versi: ' + (alam ? 'suara alam' : 'binaural beat'),
+      timer: () => this.setState(st => { const ti = (st.ti + 1) % Pemutar.TIMER.length; return { ti, tSisa: Pemutar.TIMER[ti] * 60, vol: 1 }; }),
+      tLabel: memelan ? 'Memelan' : tm + ' menit', tAria: 'Berhenti otomatis, ' + tm + ' menit',
       tukar: () => this.setState(s => ({ main: !s.main })) };
   }
 
   render() {
+    if (this.state.selesai) return <Navigate to="/audio-selesai" replace />;
     const __v = this.renderVals() || {};
     return (
       <Screen name="Pemutar" title="Pemutar" style={{ position: "relative", overflow: "hidden", background: "#0F1A2A", color: "#E8EEF5", fontFamily: "'Plus Jakarta Sans',system-ui,sans-serif", fontSize: "16px", lineHeight: "1.45" }}>
@@ -52,24 +71,6 @@ export default class Pemutar extends DCLogic {
           <p style={{ margin: "4px 0 0", color: "#A3B1C2", display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
             <span>
               {"Malam ke-2 dari 7"}
-            </span>
-            <span aria-label={__v.vAria} style={{ display: "inline-flex", alignItems: "center", gap: "6px", padding: "2px 10px", borderRadius: "12px", background: "#1A2738", color: "#A4D3AB", fontSize: "13px", fontWeight: "700" }}>
-              {__v.bin ? (
-                <>
-                  <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>
-                    <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
-                  </svg>
-                </>
-              ) : null}
-              {__v.alam ? (
-                <>
-                  <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>
-                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
-                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-                  </svg>
-                </>
-              ) : null}
-              {__v.vNama}
             </span>
           </p>
           <div style={{ marginTop: "24px" }}>
@@ -123,15 +124,6 @@ export default class Pemutar extends DCLogic {
             </button>
           </div>
           <span style={{ flex: "1" }} />
-          <DcLink href="ModeTidur.dc.html" style={{ width: "100%", boxSizing: "border-box", minHeight: "52px", borderRadius: "26px", border: "1px solid #2A3B52", color: "#E8EEF5", textDecoration: "none", fontWeight: "700", display: "flex", alignItems: "center", justifyContent: "center", gap: "10px" }}>
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none" }}>
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-            </svg>
-            {"Mode tidur"}
-          </DcLink>
-          <DcLink href="AudioSelesai.dc.html" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "44px", marginTop: "6px", color: "#6B7A90", fontWeight: "700", fontSize: "13px", textDecoration: "none" }}>
-            {"Lompat ke akhir (prototipe)"}
-          </DcLink>
         </div>
         {" "}
       </Screen>

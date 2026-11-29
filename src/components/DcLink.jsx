@@ -8,10 +8,10 @@ import { pathFor } from '../routes.generated.js';
  */
 export function resolveHref(href) {
   if (typeof href !== 'string') return null;
-  const m = href.match(/^(?:\.\/|\/)?([A-Za-z0-9_-]+)\.dc\.html(#.*)?$/);
+  const m = href.match(/^(?:\.\/|\/)?([A-Za-z0-9_-]+)\.dc\.html(\?[^#]*)?(#.*)?$/);
   if (!m) return null;
   const path = pathFor[m[1]];
-  return path ? path + (m[2] || '') : null;
+  return path ? path + (m[2] || '') + (m[3] || '') : null;
 }
 
 export default function DcLink({ href, children, ...rest }) {

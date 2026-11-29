@@ -1,0 +1,30 @@
+/* Opening animation (from the Mashraf prototype, 14 November 2026):
+   the moon rises, the palm tree grows, then the name appears. */
+.splash {
+  position: fixed; inset: 0; z-index: 80;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 100%; margin: 0; padding: 0; border: 0;
+  background: #0A2A1E; color: #FFFFFF; font: inherit; cursor: pointer;
+  transition: opacity .45s ease;
+}
+.splash.pergi { opacity: 0; pointer-events: none; }
+.splash svg { display: block; overflow: visible; max-width: 100%; height: auto; }
+.splash .sp-bulan { transform-box: fill-box; transform-origin: center; animation: spBulan 1s cubic-bezier(.2,.8,.2,1) both; }
+.splash .sp-cincin { transform-box: fill-box; transform-origin: center; animation: spCincin 2.4s ease-out .3s both; }
+.splash .sp-tanah { animation: spNaik .7s cubic-bezier(.2,.8,.2,1) .2s both; }
+.splash .sp-benih { transform-box: fill-box; transform-origin: center; animation: spBenih .9s ease .3s both; }
+.splash .sp-batang { transform-box: fill-box; transform-origin: bottom center; animation: spTumbuh .9s cubic-bezier(.2,.9,.25,1.1) .7s both; }
+.splash .sp-daun { transform-box: view-box; transform-origin: 60px 58px; animation: spDaun .8s cubic-bezier(.2,.9,.25,1.2) 1.2s both; }
+.splash .sp-kurma { animation: spMuncul .4s ease 1.7s both; }
+.splash .sp-bintang { animation: spKedip 2.2s ease-in-out infinite; }
+.splash .sp-nama { margin-top: 6px; font-size: 40px; font-weight: 800; letter-spacing: -.02em; animation: spNaik .7s cubic-bezier(.2,.8,.2,1) 1.5s both; }
+.splash .sp-sub { margin-top: 4px; color: #A4D3AB; font-size: 17px; font-weight: 600; animation: spNaik .7s cubic-bezier(.2,.8,.2,1) 1.75s both; }
+@keyframes spBulan { from { transform: translateY(40px) scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes spCincin { 0% { transform: scale(.7); opacity: 0; } 40% { opacity: .5; } 100% { transform: scale(1.35); opacity: 0; } }
+@keyframes spNaik { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes spBenih { 0% { opacity: 0; transform: scale(.4); } 40% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(.6); } }
+@keyframes spTumbuh { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes spDaun { from { transform: scale(0) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes spMuncul { from { opacity: 0; } to { opacity: 1; } }
+@keyframes spKedip { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
+@media (prefers-reduced-motion: reduce) { .splash * { animation: none !important; } }

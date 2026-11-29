@@ -1,5 +1,5 @@
-// Generated from the design artboard BantuanAudio.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard BantuanAudio.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -56,7 +56,7 @@ export default class BantuanAudio extends DCLogic {
                   </svg>
                 </span>
                 <span style={{ flex: "1", minWidth: "0", fontWeight: "800", fontSize: "16px", lineHeight: "1.3" }}>
-                  {"Binaural beat atau suara alam?"}
+                  {"Latar suaranya apa?"}
                 </span>
                 <span style={__v.q0?.ikon}>
                   {"+"}
@@ -66,10 +66,10 @@ export default class BantuanAudio extends DCLogic {
                 <>
                   <div style={{ padding: "0 16px 16px 76px" }}>
                     <p style={{ margin: "0", color: "#4E6158", fontSize: "15px", lineHeight: "1.5" }}>
-                      {"Setelah membeli, Anda dapat keduanya. Pilih tiap kali mau mendengarkan. Keduanya pakai earphone."}
+                      {"Suara terapis dengan latar suara alam, tanpa musik. Pakai earphone."}
                     </p>
                     <DcLink href="SiapDengar.dc.html" style={{ marginTop: "10px", display: "inline-flex", alignItems: "center", gap: "6px", minHeight: "44px", color: "#0B6E49", fontWeight: "800", textDecoration: "none" }}>
-                      {"Coba pilih versi "}
+                      {"Lihat Siapkan audio "}
                       <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none", color: "#0B6E49" }}>
                         <path d="m9 18 6-6-6-6" />
                       </svg>
@@ -98,8 +98,8 @@ export default class BantuanAudio extends DCLogic {
                     <p style={{ margin: "0", color: "#4E6158", fontSize: "15px", lineHeight: "1.5" }}>
                       {"Boleh. Malam itu tetap dihitung bila audio diputar sampai akhir."}
                     </p>
-                    <DcLink href="ModeTidur.dc.html" style={{ marginTop: "10px", display: "inline-flex", alignItems: "center", gap: "6px", minHeight: "44px", color: "#0B6E49", fontWeight: "800", textDecoration: "none" }}>
-                      {"Lihat Mode tidur "}
+                    <DcLink href="Pemutar.dc.html" style={{ marginTop: "10px", display: "inline-flex", alignItems: "center", gap: "6px", minHeight: "44px", color: "#0B6E49", fontWeight: "800", textDecoration: "none" }}>
+                      {"Lihat Pemutar "}
                       <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none", color: "#0B6E49" }}>
                         <path d="m9 18 6-6-6-6" />
                       </svg>

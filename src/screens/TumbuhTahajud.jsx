@@ -1,5 +1,5 @@
-// Generated from the design artboard TumbuhTahajud.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard TumbuhTahajud.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -46,22 +46,9 @@ export default class TumbuhTahajud extends DCLogic {
                 <circle cx="288.16" cy="81.6" r="41.28" fill="#13213A" />
               </svg>
               <div style={{ position: "absolute", left: "22px", right: "22px", bottom: "22px" }}>
-                <div style={{ color: "#E3C17A", fontSize: "14px", fontWeight: "800" }}>
+                <h1 style={{ margin: "0", color: "#F2EDE0", fontSize: "40px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1.05" }}>
                   {"Tahajud"}
-                </div>
-                <div style={{ marginTop: "6px" }}>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: "8px", color: "#F2EDE0" }}>
-                    <span style={{ fontSize: "76px", fontWeight: "800", letterSpacing: "-.04em", lineHeight: "1" }}>
-                      {"30"}
-                    </span>
-                    <span style={{ fontSize: "17px", fontWeight: "700", opacity: ".85", color: "#CFE0D3" }}>
-                      {"malam tanpa terputus"}
-                    </span>
-                  </div>
-                </div>
-                <div style={{ marginTop: "14px", fontSize: "22px", fontWeight: "800", letterSpacing: "-.02em" }}>
-                  {"Kini Anda penjaga tahajud."}
-                </div>
+                </h1>
               </div>
             </section>
             <div style={{ marginTop: "14px", padding: "18px", display: "grid", gridTemplateColumns: "1fr auto 1fr", gap: "12px", alignItems: "center", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
@@ -102,12 +89,6 @@ export default class TumbuhTahajud extends DCLogic {
                     <rect x="56" y="56" width="10" height="10" rx="5.0" fill="#EEF2EE" />
                     <rect x="70" y="56" width="10" height="10" rx="5.0" fill="#EEF2EE" />
                   </svg>
-                </div>
-                <div style={{ marginTop: "8px", fontWeight: "800" }}>
-                  {"2 malam"}
-                  <span style={{ color: "#6B7C73", fontWeight: "600" }}>
-                    {" sebulan"}
-                  </span>
                 </div>
               </div>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#C99A2E" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>
@@ -151,22 +132,19 @@ export default class TumbuhTahajud extends DCLogic {
                     <rect x="70" y="56" width="10" height="10" rx="5.0" fill="#0B6E49" />
                   </svg>
                 </div>
-                <div style={{ marginTop: "8px", fontWeight: "800" }}>
-                  {"30 dari 30"}
-                </div>
               </div>
             </div>
             <div style={{ marginTop: "14px", padding: "18px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
               <div style={{ display: "flex", alignItems: "baseline" }}>
                 <span style={{ fontWeight: "800", fontSize: "17px" }}>
-                  {"66 malam terakhir"}
+                  {"Malam terakhir"}
                 </span>
                 <span style={{ flex: "1" }} />
                 <span style={{ color: "#6B7C73", fontSize: "13px", fontWeight: "700" }}>
                   {"hari ini"}
                 </span>
               </div>
-              <svg role="img" aria-label="Kalender tahajud: 46 dari 66 malam, 30 malam terakhir tanpa terputus" viewBox="0 0 304 164" width="100%" style={{ marginTop: "14px", display: "block" }}>
+              <svg role="img" aria-label="Kalender tahajud" viewBox="0 0 304 164" width="100%" style={{ marginTop: "14px", display: "block" }}>
                 <rect x="0" y="0" width="24" height="24" rx="7" fill="#7FBF96" />
                 <rect x="28" y="0" width="24" height="24" rx="7" fill="#E6ECE7" />
                 <rect x="56" y="0" width="24" height="24" rx="7" fill="#E6ECE7" />
@@ -242,27 +220,12 @@ export default class TumbuhTahajud extends DCLogic {
                 <path d="M16.0 26 H80.6" stroke="#0B6E49" strokeWidth="6" strokeLinecap="round" />
                 <circle cx="16.0" cy="26" r="13" fill="#0B6E49" stroke="#0B6E49" strokeWidth="3" />
                 <path d="M16.0 26 l4 4 l7 -8" fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" transform="translate(-5.5 0)" />
-                <text x="16.0" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#13261E" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"7"}
-                </text>
                 <circle cx="108.7" cy="26" r="13" fill="#FFFFFF" stroke="#D5DED6" strokeWidth="3" />
-                <text x="108.7" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#6B7C73" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"40"}
-                </text>
                 <circle cx="201.3" cy="26" r="13" fill="#FFFFFF" stroke="#D5DED6" strokeWidth="3" />
-                <text x="201.3" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#6B7C73" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"66"}
-                </text>
                 <circle cx="294.0" cy="26" r="13" fill="#FFFFFF" stroke="#D5DED6" strokeWidth="3" />
-                <text x="294.0" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#6B7C73" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"100"}
-                </text>
                 <circle cx="80.6" cy="26" r="15" fill="#E3C17A" opacity=".35" className="halo" />
                 <circle cx="80.6" cy="26" r="7" fill="#C99A2E" stroke="#FFFFFF" strokeWidth="2.5" />
               </svg>
-              <div style={{ marginTop: "6px", fontWeight: "800", fontSize: "16px" }}>
-                {"10 malam lagi menuju 40."}
-              </div>
             </div>
             <DcLink href="KartuBagikan.dc.html" style={{ marginTop: "22px", display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", minHeight: "56px", borderRadius: "28px", background: "#13261E", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "16px" }}>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>

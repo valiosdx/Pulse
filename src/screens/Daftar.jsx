@@ -1,5 +1,5 @@
-// Generated from the design artboard Daftar.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard Daftar.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -61,14 +61,8 @@ export default class Daftar extends DCLogic {
               </span>
               <input type="email" autoComplete="email" placeholder="nama@email.com" style={{ width: "100%", boxSizing: "border-box", minHeight: "56px", padding: "0 18px", borderRadius: "16px", border: "1px solid #C9D5CB", background: "#FFFFFF", color: "#13261E", fontSize: "16px" }} />
             </label>
-            <label style={{ display: "block", marginTop: "16px" }}>
-              <span style={{ display: "block", fontWeight: "700", fontSize: "15px", marginBottom: "8px" }}>
-                {"Password"}
-              </span>
-              <input type="password" autoComplete="new-password" placeholder="Minimal 8 karakter" style={{ width: "100%", boxSizing: "border-box", minHeight: "56px", padding: "0 18px", borderRadius: "16px", border: "1px solid #C9D5CB", background: "#FFFFFF", color: "#13261E", fontSize: "16px" }} />
-            </label>
             <div style={{ marginTop: "22px" }}>
-              <DcLink href="Main.dc.html" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "56px", borderRadius: "28px", background: "#0B6E49", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "17px" }}>
+              <DcLink href="KodeMasuk.dc.html?ke=daftar" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "56px", borderRadius: "28px", background: "#0B6E49", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "17px" }}>
                 {"Daftar"}
               </DcLink>
             </div>

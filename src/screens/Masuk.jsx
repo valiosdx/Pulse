@@ -1,5 +1,5 @@
-// Generated from the design artboard Masuk.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard Masuk.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -62,22 +62,14 @@ export default class Masuk extends DCLogic {
               </span>
               <input type="email" autoComplete="email" placeholder="nama@email.com" style={{ width: "100%", boxSizing: "border-box", minHeight: "56px", padding: "0 18px", borderRadius: "16px", border: "1px solid #C9D5CB", background: "#FFFFFF", color: "#13261E", fontSize: "16px" }} />
             </label>
-            <label style={{ display: "block", marginTop: "16px" }}>
-              <span style={{ display: "block", fontWeight: "700", fontSize: "15px", marginBottom: "8px" }}>
-                {"Password"}
-              </span>
-              <input type="password" autoComplete="current-password" placeholder="Minimal 8 karakter" style={{ width: "100%", boxSizing: "border-box", minHeight: "56px", padding: "0 18px", borderRadius: "16px", border: "1px solid #C9D5CB", background: "#FFFFFF", color: "#13261E", fontSize: "16px" }} />
-            </label>
-            <div style={{ display: "flex", justifyContent: "flex-end" }}>
-              <DcLink href="LupaPassword.dc.html" style={{ display: "inline-flex", alignItems: "center", minHeight: "48px", fontWeight: "700", fontSize: "15px", textDecoration: "none" }}>
-                {"Lupa password?"}
+            <div style={{ marginTop: "22px" }}>
+              <DcLink href="KodeMasuk.dc.html?ke=masuk" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "56px", borderRadius: "28px", background: "#0B6E49", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "17px" }}>
+                {"Kirim kode"}
               </DcLink>
             </div>
-            <div style={{ marginTop: "4px" }}>
-              <DcLink href="SelamatDatang.dc.html" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "56px", borderRadius: "28px", background: "#0B6E49", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "17px" }}>
-                {"Masuk"}
-              </DcLink>
-            </div>
+            <p style={{ margin: "12px 0 0", textAlign: "center", color: "#4E6158", fontSize: "15px" }}>
+              {"Tanpa password. Kode masuk dikirim ke email Anda."}
+            </p>
             <p style={{ margin: "18px 0 0", textAlign: "center", color: "#4E6158" }}>
               {"Belum punya akun? "}
               <DcLink href="Daftar.dc.html" style={{ fontWeight: "800", textDecoration: "none" }}>

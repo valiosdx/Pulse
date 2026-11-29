@@ -1,5 +1,5 @@
-// Generated from the design artboard Tonggak.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard Tonggak.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -57,22 +57,8 @@ export default class Tonggak extends DCLogic {
           </header>
           <span style={{ flex: "1" }} />
           <div className="naik" style={{ textAlign: "center" }}>
-            <div style={{ fontSize: "84px", fontWeight: "800", letterSpacing: "-.05em", lineHeight: ".95", color: "#F2EDE0" }}>
-              {"40 hari"}
-            </div>
-            <div style={{ marginTop: "6px", fontSize: "22px", fontWeight: "700", color: "#CFE0D3" }}>
-              {"tanpa rokok."}
-            </div>
-            <div style={{ marginTop: "18px", display: "inline-flex", alignItems: "center", gap: "10px", padding: "8px 16px", borderRadius: "999px", background: "rgba(255,255,255,.08)", color: "#CFE0D3", fontSize: "14px", fontWeight: "700" }}>
-              <span style={{ textDecoration: "line-through", opacity: ".8" }}>
-                {"16 batang sehari"}
-              </span>
-              <span style={{ color: "#E3C17A" }}>
-                {"0"}
-              </span>
-            </div>
-            <div style={{ marginTop: "18px", fontSize: "24px", fontWeight: "800", color: "#E3C17A", letterSpacing: "-.02em" }}>
-              {"Anda bukan perokok lagi."}
+            <div style={{ fontSize: "56px", fontWeight: "800", letterSpacing: "-.04em", lineHeight: "1", color: "#F2EDE0" }}>
+              {"Bebas rokok."}
             </div>
           </div>
           <DcLink href="KartuBagikan.dc.html" style={{ marginTop: "28px", display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", minHeight: "56px", borderRadius: "28px", background: "#E3C17A", color: "#2B1F06", textDecoration: "none", fontWeight: "800", fontSize: "16px" }}>

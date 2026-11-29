@@ -1,5 +1,5 @@
-// Generated from the design artboard TumbuhRokok.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard TumbuhRokok.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -56,27 +56,16 @@ export default class TumbuhRokok extends DCLogic {
                 </g>
               </svg>
               <div style={{ position: "absolute", left: "22px", right: "22px", bottom: "22px" }}>
-                <div style={{ color: "#2F6B4C", fontSize: "14px", fontWeight: "800" }}>
+                <h1 style={{ margin: "0", color: "#0B3D2A", fontSize: "40px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1.05" }}>
                   {"Bebas rokok"}
-                </div>
-                <div style={{ marginTop: "6px" }}>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: "8px", color: "#0B3D2A" }}>
-                    <span style={{ fontSize: "76px", fontWeight: "800", letterSpacing: "-.04em", lineHeight: "1" }}>
-                      {"40"}
-                    </span>
-                    <span style={{ fontSize: "17px", fontWeight: "700", opacity: ".85" }}>
-                      {"hari"}
-                    </span>
-                  </div>
-                </div>
-                <div style={{ marginTop: "14px", fontSize: "22px", fontWeight: "800", letterSpacing: "-.02em" }}>
-                  {"Kini Anda bukan perokok."}
-                </div>
+                </h1>
               </div>
             </section>
             <DcLink href="Tonggak.dc.html" style={{ marginTop: "14px", display: "flex", alignItems: "center", gap: "14px", padding: "14px 16px", borderRadius: "24px", background: "#0A2A1E", color: "#F2EDE0", textDecoration: "none" }}>
               <span style={{ flex: "none", width: "46px", height: "46px", borderRadius: "50%", background: "#E3C17A", color: "#3F2D07", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "800", fontSize: "17px" }}>
-                {"40"}
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
               </span>
               <span style={{ flex: "1", fontWeight: "800" }}>
                 {"Tonggak baru tercapai"}
@@ -85,35 +74,6 @@ export default class TumbuhRokok extends DCLogic {
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </DcLink>
-            <div style={{ marginTop: "14px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px" }}>
-              <div style={{ padding: "16px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
-                <svg aria-hidden="true" viewBox="0 0 40 40" width="34" height="34" style={{ display: "block" }}>
-                  <rect x="5" y="17" width="26" height="7" rx="2" fill="#D5DED6" />
-                  <rect x="5" y="17" width="8" height="7" rx="2" fill="#E3B07A" />
-                  <path d="M6 33 L34 7" stroke="#A84A38" strokeWidth="3.4" strokeLinecap="round" />
-                </svg>
-                <div style={{ marginTop: "10px", fontSize: "28px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1" }}>
-                  {"640"}
-                </div>
-                <div style={{ marginTop: "4px", color: "#4E6158", fontSize: "13.5px", fontWeight: "700", lineHeight: "1.3" }}>
-                  {"batang tidak dihisap"}
-                </div>
-              </div>
-              <div style={{ padding: "16px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
-                <svg aria-hidden="true" viewBox="0 0 40 40" width="34" height="34" style={{ display: "block" }}>
-                  <ellipse cx="20" cy="27" rx="13" ry="5" fill="#C99A2E" />
-                  <rect x="7" y="18" width="26" height="9" fill="#C99A2E" />
-                  <ellipse cx="20" cy="18" rx="13" ry="5" fill="#E3C17A" />
-                  <ellipse cx="20" cy="12" rx="13" ry="5" fill="#F2D69A" transform="translate(0 -1)" />
-                </svg>
-                <div style={{ marginTop: "10px", fontSize: "28px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1" }}>
-                  {"Rp1,2 jt"}
-                </div>
-                <div style={{ marginTop: "4px", color: "#4E6158", fontSize: "13.5px", fontWeight: "700", lineHeight: "1.3" }}>
-                  {"tetap di dompet"}
-                </div>
-              </div>
-            </div>
             <div style={{ marginTop: "14px", padding: "18px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
               <div style={{ fontWeight: "800", fontSize: "17px" }}>
                 {"Batang per hari"}
@@ -164,15 +124,6 @@ export default class TumbuhRokok extends DCLogic {
                   </svg>
                 </div>
               </div>
-              <div style={{ marginTop: "8px", display: "flex", color: "#6B7C73", fontSize: "13px", fontWeight: "700" }}>
-                <span>
-                  {"Hari 1: 16"}
-                </span>
-                <span style={{ flex: "1" }} />
-                <span style={{ color: "#0B6E49" }}>
-                  {"Hari ini: 0"}
-                </span>
-              </div>
             </div>
             <div style={{ marginTop: "14px", padding: "18px 20px 14px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
               <svg role="img" aria-label="Tonggak perjalanan" viewBox="0 0 310 74" width="100%" style={{ display: "block", overflow: "visible" }}>
@@ -180,33 +131,15 @@ export default class TumbuhRokok extends DCLogic {
                 <path d="M16.0 26 H155.0" stroke="#0B6E49" strokeWidth="6" strokeLinecap="round" />
                 <circle cx="16.0" cy="26" r="13" fill="#0B6E49" stroke="#0B6E49" strokeWidth="3" />
                 <path d="M16.0 26 l4 4 l7 -8" fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" transform="translate(-5.5 0)" />
-                <text x="16.0" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#13261E" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"1"}
-                </text>
                 <circle cx="85.5" cy="26" r="13" fill="#0B6E49" stroke="#0B6E49" strokeWidth="3" />
                 <path d="M85.5 26 l4 4 l7 -8" fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" transform="translate(-5.5 0)" />
-                <text x="85.5" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#13261E" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"7"}
-                </text>
                 <circle cx="155.0" cy="26" r="13" fill="#0B6E49" stroke="#0B6E49" strokeWidth="3" />
                 <path d="M155.0 26 l4 4 l7 -8" fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" transform="translate(-5.5 0)" />
-                <text x="155.0" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#13261E" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"40"}
-                </text>
                 <circle cx="224.5" cy="26" r="13" fill="#FFFFFF" stroke="#D5DED6" strokeWidth="3" />
-                <text x="224.5" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#6B7C73" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"100"}
-                </text>
                 <circle cx="294.0" cy="26" r="13" fill="#FFFFFF" stroke="#D5DED6" strokeWidth="3" />
-                <text x="294.0" y="62" textAnchor="middle" fontSize="13" fontWeight="800" fill="#6B7C73" fontFamily="Plus Jakarta Sans,sans-serif">
-                  {"1 thn"}
-                </text>
                 <circle cx="155.0" cy="26" r="15" fill="#E3C17A" opacity=".35" className="halo" />
                 <circle cx="155.0" cy="26" r="7" fill="#C99A2E" stroke="#FFFFFF" strokeWidth="2.5" />
               </svg>
-              <div style={{ marginTop: "6px", fontWeight: "800", fontSize: "16px" }}>
-                {"60 hari lagi menuju 100."}
-              </div>
             </div>
             <DcLink href="KartuBagikan.dc.html" style={{ marginTop: "22px", display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", minHeight: "56px", borderRadius: "28px", background: "#13261E", color: "#FFFFFF", textDecoration: "none", fontWeight: "800", fontSize: "16px" }}>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>

@@ -1,5 +1,5 @@
-// Generated from the design artboard TumbuhKarya.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard TumbuhKarya.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -34,22 +34,9 @@ export default class TumbuhKarya extends DCLogic {
               </DcLink>
             </header>
             <section style={{ position: "relative", marginTop: "4px", padding: "22px 22px 0", borderRadius: "30px", overflow: "hidden", background: "#F7EFD9", color: "#3F2D07" }}>
-              <div style={{ color: "#7A5A12", fontSize: "14px", fontWeight: "800" }}>
+              <h1 style={{ margin: "0", color: "#3F2D07", fontSize: "40px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1.05" }}>
                 {"Konten kreator"}
-              </div>
-              <div style={{ marginTop: "6px" }}>
-                <div style={{ display: "flex", alignItems: "baseline", gap: "8px", color: "#3F2D07" }}>
-                  <span style={{ fontSize: "64px", fontWeight: "800", letterSpacing: "-.04em", lineHeight: "1" }}>
-                    {"100rb"}
-                  </span>
-                  <span style={{ fontSize: "17px", fontWeight: "700", opacity: ".85" }}>
-                    {"pengikut"}
-                  </span>
-                </div>
-              </div>
-              <div style={{ marginTop: "6px", color: "#7A5A12", fontSize: "15px", fontWeight: "700" }}>
-                {"dari 1.200, dalam 3 bulan"}
-              </div>
+              </h1>
               <div style={{ margin: "18px -22px 0", height: "150px" }}>
                 <svg aria-hidden="true" viewBox="0 0 350 150" width="100%" height="150" style={{ display: "block", overflow: "visible" }}>
                   <path d="M10.0 138.4 C23.8 138.4, 23.8 138.1, 37.5 138.1 C51.2 138.1, 51.2 137.4, 65.0 137.4 C78.8 137.4, 78.8 136.4, 92.5 136.4 C106.2 136.4, 106.2 134.8, 120.0 134.8 C133.8 134.8, 133.8 132.2, 147.5 132.2 C161.2 132.2, 161.2 128.9, 175.0 128.9 C188.8 128.9, 188.8 124.4, 202.5 124.4 C216.2 124.4, 216.2 116.6, 230.0 116.6 C243.8 116.6, 243.8 104.9, 257.5 104.9 C271.2 104.9, 271.2 86.7, 285.0 86.7 C298.8 86.7, 298.8 58.1, 312.5 58.1 C326.2 58.1, 326.2 10.0, 340.0 10.0 L340.0 150 L10.0 150 Z" fill="rgba(201,154,46,.22)" />
@@ -73,27 +60,6 @@ export default class TumbuhKarya extends DCLogic {
                 {"Nov"}
               </span>
             </div>
-            <div style={{ marginTop: "18px", fontSize: "22px", fontWeight: "800", letterSpacing: "-.02em" }}>
-              {"Kini Anda kreator yang konsisten."}
-            </div>
-            <div style={{ marginTop: "14px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px" }}>
-              <div style={{ padding: "16px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
-                <div style={{ fontSize: "28px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1" }}>
-                  {"92"}
-                </div>
-                <div style={{ marginTop: "4px", color: "#4E6158", fontSize: "13.5px", fontWeight: "700", lineHeight: "1.3" }}>
-                  {"konten diunggah"}
-                </div>
-              </div>
-              <div style={{ padding: "16px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
-                <div style={{ fontSize: "28px", fontWeight: "800", letterSpacing: "-.03em", lineHeight: "1" }}>
-                  {"5 dari 7"}
-                </div>
-                <div style={{ marginTop: "4px", color: "#4E6158", fontSize: "13.5px", fontWeight: "700", lineHeight: "1.3" }}>
-                  {"hari posting sepekan"}
-                </div>
-              </div>
-            </div>
             <div style={{ marginTop: "14px", padding: "18px", borderRadius: "24px", background: "#FFFFFF", boxShadow: "0 1px 2px rgba(19,38,30,.06),0 8px 24px -12px rgba(19,38,30,.18)" }}>
               <ul style={{ listStyle: "none", margin: "0", padding: "0" }}>
                 <li style={{ position: "relative", display: "flex", gap: "14px", paddingBottom: "18px" }}>
@@ -109,9 +75,6 @@ export default class TumbuhKarya extends DCLogic {
                       {"Mulai program"}
                     </span>
                   </span>
-                  <span style={{ flex: "none", fontWeight: "800", color: "#13261E" }}>
-                    {"1,2rb"}
-                  </span>
                 </li>
                 <li style={{ position: "relative", display: "flex", gap: "14px", paddingBottom: "18px" }}>
                   <span style={{ position: "relative", flex: "none", width: "14px", display: "flex", justifyContent: "center" }}>
@@ -123,11 +86,8 @@ export default class TumbuhKarya extends DCLogic {
                       {"Sep"}
                     </span>
                     <span style={{ display: "block", fontWeight: "800" }}>
-                      {"Video pertama 10rb tayang"}
+                      {"Video pertama"}
                     </span>
-                  </span>
-                  <span style={{ flex: "none", fontWeight: "800", color: "#13261E" }}>
-                    {"6rb"}
                   </span>
                 </li>
                 <li style={{ position: "relative", display: "flex", gap: "14px", paddingBottom: "18px" }}>
@@ -140,11 +100,8 @@ export default class TumbuhKarya extends DCLogic {
                       {"Okt"}
                     </span>
                     <span style={{ display: "block", fontWeight: "800" }}>
-                      {"Posting 5 hari sepekan"}
+                      {"Posting rutin"}
                     </span>
-                  </span>
-                  <span style={{ flex: "none", fontWeight: "800", color: "#13261E" }}>
-                    {"27rb"}
                   </span>
                 </li>
                 <li style={{ position: "relative", display: "flex", gap: "14px", paddingBottom: "0" }}>
@@ -159,9 +116,6 @@ export default class TumbuhKarya extends DCLogic {
                       {"Hari ini"}
                     </span>
                   </span>
-                  <span style={{ flex: "none", fontWeight: "800", color: "#B07D1B" }}>
-                    {"100rb"}
-                  </span>
                 </li>
               </ul>
             </div>
@@ -171,7 +125,7 @@ export default class TumbuhKarya extends DCLogic {
                 <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
               </svg>
               <span style={{ flex: "1" }}>
-                {"Angka dicatat sendiri"}
+                {"Dicatat sendiri"}
               </span>
               <DcLink href="TumbuhKarya.dc.html" style={{ color: "#0B6E49", textDecoration: "none", fontWeight: "800", minHeight: "44px", display: "flex", alignItems: "center" }}>
                 {"Perbarui"}

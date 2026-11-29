@@ -1,5 +1,5 @@
-// Generated from the design artboard HalamanAudio.dc.html by tools/dc2react.py.
-// Edit the design and run the converter again, or edit here and keep it.
+// Hand-edited screen (owner decisions, November 2026). Based on the design
+// artboard HalamanAudio.dc.html. tools/dc2react.py does not overwrite this file.
 import React from 'react';
 import DCLogic from '../lib/DCLogic.js';
 import Screen from '../components/Screen.jsx';
@@ -7,15 +7,10 @@ import DcLink from '../components/DcLink.jsx';
 import './HalamanAudio.css';
 
 export default class HalamanAudio extends DCLogic {
-  state = { main: false, versi: 'binaural' };
+  state = { main: false };
   renderVals() {
-    const m = this.state.main, versi = this.state.versi;
-    const o = id => { const on = versi === id; return { sel: on, pilih: () => this.setState({ versi: id, main: false }),
-      g: { display: 'block', width: '100%', boxSizing: 'border-box', textAlign: 'left', padding: on ? '11px 13px 13px' : '12px 14px 14px', borderRadius: 18, border: on ? '2px solid #5E4F93' : '1px solid #D5DED6', background: on ? '#EDEAF6' : '#FFFFFF', color: '#13261E' },
-      d: { width: 20, height: 20, borderRadius: 10, boxSizing: 'border-box', flex: 'none', background: '#FFFFFF', border: on ? '6px solid #5E4F93' : '2px solid #8FA89A' } }; };
-    const nama = versi === 'binaural' ? 'binaural beat' : 'suara alam';
+    const m = this.state.main;
     return { main: m, diam: !m, aria: m ? 'Jeda cuplikan' : 'Putar cuplikan', ket: m ? '0:12 dari 1:00' : 'Gratis, tanpa daftar',
-      b: o('binaural'), v: o('alam'),
       tukar: () => this.setState({ main: !m }) };
   }
 
@@ -53,43 +48,11 @@ export default class HalamanAudio extends DCLogic {
             <p style={{ margin: "6px 0 0", color: "#4E6158", fontSize: "17px" }}>
               {"Tenang saat kamera menyala."}
             </p>
-            <h2 style={{ margin: "22px 0 10px", fontSize: "16px", fontWeight: "800" }}>
-              {"Anda dapat dua versi"}
-            </h2>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "8px" }}>
-              <div style={{ padding: "12px 14px 14px", borderRadius: "18px", border: "1px solid #D5DED6", background: "#FFFFFF" }}>
-                <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#5E4F93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none" }}>
-                    <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
-                  </svg>
-                </span>
-                <span style={{ display: "block", marginTop: "10px", fontWeight: "800", fontSize: "16px", lineHeight: "1.25" }}>
-                  {"Binaural beat"}
-                </span>
-                <span style={{ display: "block", marginTop: "2px", fontSize: "14px", color: "#4E6158" }}>
-                  {"Latar nada binaural"}
-                </span>
-              </div>
-              <div style={{ padding: "12px 14px 14px", borderRadius: "18px", border: "1px solid #D5DED6", background: "#FFFFFF" }}>
-                <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#5E4F93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none" }}>
-                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
-                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
-                  </svg>
-                </span>
-                <span style={{ display: "block", marginTop: "10px", fontWeight: "800", fontSize: "16px", lineHeight: "1.25" }}>
-                  {"Suara alam"}
-                </span>
-                <span style={{ display: "block", marginTop: "2px", fontSize: "14px", color: "#4E6158" }}>
-                  {"Latar suara alam"}
-                </span>
-              </div>
-            </div>
-            <p style={{ margin: "10px 0 0", display: "flex", alignItems: "center", gap: "8px", color: "#4E6158", fontSize: "14px", fontWeight: "600" }}>
+            <p style={{ margin: "18px 0 0", display: "flex", alignItems: "center", gap: "8px", color: "#4E6158", fontSize: "14px", fontWeight: "600" }}>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5E4F93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flex: "none" }}>
                 <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
               </svg>
-              {"Keduanya pakai earphone. Dipilih tiap kali mau mendengarkan."}
+              {"Suara terapis dengan latar suara alam. Pakai earphone."}
             </p>
             <button onClick={__v.tukar} aria-label={__v.aria} style={{ marginTop: "12px", display: "flex", alignItems: "center", gap: "14px", width: "100%", padding: "12px 16px 12px 12px", borderRadius: "30px", border: "0", background: "#EDEAF6", color: "#2B2250", textAlign: "left" }}>
               <span style={{ flex: "none", width: "48px", height: "48px", borderRadius: "24px", background: "#5E4F93", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -176,7 +139,7 @@ export default class HalamanAudio extends DCLogic {
               {"Rp99.000"}
             </div>
             <div style={{ color: "#4E6158", fontSize: "14px" }}>
-              {"sekali bayar, dua versi"}
+              {"sekali bayar, milik selamanya"}
             </div>
           </div>
           <DcLink href="RingkasanPesanan.dc.html" style={{ flex: "none", minHeight: "56px", padding: "0 26px", borderRadius: "28px", background: "#0B6E49", color: "#FFFFFF", display: "flex", alignItems: "center", textDecoration: "none", fontWeight: "800", fontSize: "17px" }}>

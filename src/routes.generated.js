@@ -11,7 +11,6 @@ export const screens = [
   { name: "ProgramPremium", path: "/program-premium", title: "Program Premium: Futuhat Rezeki Premium", board: "7 Halaman Program Premium", Component: lazy(() => import('./screens/ProgramPremium.jsx')) },
   { name: "Masuk", path: "/masuk", title: "Masuk", board: "8 Masuk", Component: lazy(() => import('./screens/Masuk.jsx')) },
   { name: "Daftar", path: "/daftar", title: "Daftar", board: "9 Daftar", Component: lazy(() => import('./screens/Daftar.jsx')) },
-  { name: "LupaPassword", path: "/lupa-password", title: "Lupa password", board: "10 Lupa password", Component: lazy(() => import('./screens/LupaPassword.jsx')) },
   { name: "SelamatDatang", path: "/selamat-datang", title: "Selamat datang kembali", board: "11 Selamat Datang Kembali", Component: lazy(() => import('./screens/SelamatDatang.jsx')) },
   { name: "Akses", path: "/akses", title: "Pilih akses", board: "12 Pilih akses", Component: lazy(() => import('./screens/Akses.jsx')) },
   { name: "RingkasanPesanan", path: "/ringkasan-pesanan", title: "Ringkasan pesanan", board: "13 Ringkasan Pesanan", Component: lazy(() => import('./screens/RingkasanPesanan.jsx')) },
@@ -27,7 +26,6 @@ export const screens = [
   { name: "CekDiri", path: "/cek-diri", title: "Cek Diri", board: "23 Cek Diri", Component: lazy(() => import('./screens/CekDiri.jsx')) },
   { name: "SebelumMulai", path: "/sebelum-mulai", title: "Sebelum mulai", board: "24 Sebelum Mulai", Component: lazy(() => import('./screens/SebelumMulai.jsx')) },
   { name: "Pemutar", path: "/pemutar", title: "Pemutar", board: "25 Pemutar", Component: lazy(() => import('./screens/Pemutar.jsx')) },
-  { name: "ModeTidur", path: "/mode-tidur", title: "Mode tidur", board: "26 Mode tidur", Component: lazy(() => import('./screens/ModeTidur.jsx')) },
   { name: "AudioSelesai", path: "/audio-selesai", title: "Audio selesai", board: "27 Audio Selesai", Component: lazy(() => import('./screens/AudioSelesai.jsx')) },
   { name: "CekAkhir", path: "/cek-akhir", title: "Cek Akhir", board: "28 Cek Akhir", Component: lazy(() => import('./screens/CekAkhir.jsx')) },
   { name: "Hasil7Hari", path: "/hasil-7-hari", title: "Hasil 7 hari", board: "29 Hasil 7 Hari", Component: lazy(() => import('./screens/Hasil7Hari.jsx')) },
@@ -66,6 +64,7 @@ export const screens = [
   { name: "ChatBantuan", path: "/chat-bantuan", title: "Chat bantuan", board: "61 Chat bantuan", Component: lazy(() => import('./screens/ChatBantuan.jsx')) },
   { name: "HentikanLangganan", path: "/hentikan-langganan", title: "Hentikan perpanjangan", board: "62 Hentikan perpanjangan", Component: lazy(() => import('./screens/HentikanLangganan.jsx')) },
   { name: "BuktiPotong", path: "/bukti-potong", title: "Bukti potong pajak", board: "63 Bukti potong pajak", Component: lazy(() => import('./screens/BuktiPotong.jsx')) },
+  { name: "KodeMasuk", path: "/kode-masuk", title: "Kode masuk", board: "Kode masuk dari email", Component: lazy(() => import('./screens/KodeMasuk.jsx')) },
 ];
 
 export const pathFor = Object.fromEntries(screens.map((s) => [s.name, s.path]));
